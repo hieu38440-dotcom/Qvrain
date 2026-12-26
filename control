@@ -1,0 +1,8 @@
+Package: com.quantv.raindrops
+Name: QuantV RainDrops
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Experimental GTA V iOS windshield rain-rendering scaffold.
+Maintainer: QuantV RainDrops
+Author: QuantV RainDrops
+Section: Tweaks
